@@ -53,7 +53,7 @@ def player_has_hit_baddie(player_rect, baddies):
     for b in baddies:# baddie 중에 하나라도 충돌했을 때
         if player_rect.colliderect(b['rect']):
             return True
-        return False
+    return False
 
 # Set up pygame, the window, and the mouse cursor.
 pygame.init()
